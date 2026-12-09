@@ -22,13 +22,15 @@ AIFFEL_Quest_LLM
 │   │   └── README.md
 │   └── NLP05
 │       └── README.md
-└── LLM                 # LLM(Large Language Model) 모듈의 퀘스트
-    ├── LLM01
-    │   └── README.md
-    ├── LLM02
-    │   └── README.md
-    └── LLM03
-        └── README.md
+├── LLM                 # LLM(Large Language Model) 모듈의 퀘스트
+│   ├── LLM01
+│   │   └── README.md
+│   ├── LLM02
+│   │   └── README.md
+│   └── LLM03
+│       └── README.md
+└── Python                 # 파이썬 모듈의 퀘스트
+    └── README.md
 ```
 
 
