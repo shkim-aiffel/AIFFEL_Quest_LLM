@@ -1,4 +1,4 @@
-# AIFFEL_Quest_EPA
+# AIFFEL_Quest_LLM
 
 - AIFFEL 캠퍼스 기업 프라이빗 AI 과정의 퀘스트(프로젝트, 피어리뷰) 수행 결과물을 모아둔 레포지토리입니다.
 
@@ -7,7 +7,7 @@
 ## 레포지토리 구조
 
 ```
-AIFFEL_Quest_EPA
+AIFFEL_Quest_LLM
 ├── DL                  # 머신러닝과 딥러닝(Deep Learning) 기초 모듈의 퀘스트
 │   └── DL01
 │       └── README.md
@@ -43,6 +43,3 @@ AIFFEL_Quest_EPA
 3. 디버깅 기록 또는 새로운 시도·추가 실험이 있는가
 4. 회고가 잘 작성되었는가
 5. 코드가 간결하고 효율적인가 (PEP8 준수, 함수화/모듈화 등)
-test12
-test123
-test34
